@@ -1,0 +1,6 @@
+{
+  "name": "H9loop Code Coach",
+  "description": "Intelligent interactive AI coding coach and validation platform for H9loop Code Lab (Project 14: Code Generation with Claude Code, Codex, Antigravity, and AI Studio).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
